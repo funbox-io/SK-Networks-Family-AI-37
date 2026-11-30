@@ -7,7 +7,7 @@
   "dailyHours": "주중 09:00 ~ 18:00 (1일 8시간)",
   "generated": "2026-11-30",
   "total": 120,
-  "done": 52,
+  "done": 53,
   "passed": 58,
   "phases": [
     {
@@ -2634,7 +2634,7 @@
       "phaseKey": "llm",
       "title": "",
       "tags": [],
-      "lecture": 0,
+      "lecture": 6,
       "review": 0,
       "exists": true
     },
