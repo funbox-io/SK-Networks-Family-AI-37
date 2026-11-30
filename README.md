@@ -14,7 +14,7 @@
 
 ## 🕘 최근 기록
 
-- **Day 058** · [2026-11-30 (월)](days/2026-11-30/) — _(제목 작성 전)_
+- **Day 058** · [2026-11-30 (월)](days/2026-11-30/) — LLM 13일차 — MCP(Model Context Protocol) · 호스트 · 클라이언트 · 서버 3계층 · JSON-RPC 2.0 over stdio · MCPServer 도구 서버 · MCPAdapter 클라이언트 · 데이터 계약(Pydantic) · 메인 가드
 - **Day 057** · [2026-11-27 (금)](days/2026-11-27/) — LLM 12일차 — PydanticAI Agent 로 LLM 출력 구조화(output_type · 검사 · 재시도) · 서울시 상권 분석 멀티 에이전트 1단계(CSV → MySQL 파이프라인) · 2단계(재구성 → NL2SQL → 실행 → 보고서)
 - **Day 056** · [2026-11-26 (목)](days/2026-11-26/) — LLM 11일차 — 수업 흐름도(RAG.png)대로 실습8 완성 · 분류 → (검색) → 하나의 answer_node · 비동기 · AsyncSqliteSaver 체크포인팅 · exit 루프
 - **Day 055** · [2026-11-25 (수)](days/2026-11-25/) — LLM 10일차 — 체크포인팅(Checkpoint · Checkpointing · Checkpointer) · AsyncSqliteSaver · thread_id 대화 기억 · MySQL AIOMySQLSaver · 조건부 분기 + 비동기 + 체크포인팅 RAG 챗봇
@@ -106,7 +106,7 @@
 | 055 | 13주 | [11-25 (수)](days/2026-11-25/) | LLM 10일차 — 체크포인팅(Checkpoint · Checkpointing · Checkpointer) · AsyncSqliteSaver · thread_id 대화 기억 · MySQL AIOMySQLSaver · 조건부 분기 + 비동기 + 체크포인팅 RAG 챗봇 | 📄 17 | – |
 | 056 | 13주 | [11-26 (목)](days/2026-11-26/) | LLM 11일차 — 수업 흐름도(RAG.png)대로 실습8 완성 · 분류 → (검색) → 하나의 answer_node · 비동기 · AsyncSqliteSaver 체크포인팅 · exit 루프 | 📄 12 | – |
 | 057 | 13주 | [11-27 (금)](days/2026-11-27/) | LLM 12일차 — PydanticAI Agent 로 LLM 출력 구조화(output_type · 검사 · 재시도) · 서울시 상권 분석 멀티 에이전트 1단계(CSV → MySQL 파이프라인) · 2단계(재구성 → NL2SQL → 실행 → 보고서) | 📄 13 | – |
-| 058 | 14주 | [11-30 (월)](days/2026-11-30/) | _(작성 전)_ | 📄 11 | – |
+| 058 | 14주 | [11-30 (월)](days/2026-11-30/) | LLM 13일차 — MCP(Model Context Protocol) · 호스트 · 클라이언트 · 서버 3계층 · JSON-RPC 2.0 over stdio · MCPServer 도구 서버 · MCPAdapter 클라이언트 · 데이터 계약(Pydantic) · 메인 가드 | 📄 11 | – |
 | 059 | 14주 | 12-01 (화) |  |  |  |
 | 060 | 14주 | 12-02 (수) |  |  |  |
 | 061 | 14주 | 12-03 (목) |  |  |  |
