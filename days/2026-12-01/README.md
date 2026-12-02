@@ -12,14 +12,14 @@ tags: python, llm, fine-tuning, 파인튜닝, full-fine-tuning, peft, lora, qlor
 
 `LLM (초거대언어모델)` · 14주차
 
-> **한 줄 요약** — 새 교재 `26. 파인튜닝` 에서 **입력을 바꾸는 프롬프트 엔지니어링**과 **가중치를 바꾸는 파인튜닝**, 그리고 원본은 잠그고 작은 두 행렬만 학습하는 **LoRA**(4000×4000 → 0.4%) · 원본을 4비트로 줄이는 **QLoRA** 를 배웠고, 실습으로 Qwen2.5-0.5B 를 보안 답변 **2건 · 10에폭**으로 전체 파인튜닝했다. 같은 학습을 CPU 에서 다시 돌려 다른 질문에도 물어보니, 모델은 규정이 아니라 **학습 문장 2개를 외웠고**(손실 3.23 → 0.04) 허용 질문에 **'비인가 원격 제어 프로그램을 설치해도 됩니다'** 라고 답했으며 파이썬 정렬 설명도 틀려졌다. 답변 토큰에만 손실을 걸면 질문 문장을 이어 쓰는 현상은 사라졌지만 암기 · 과잉 거절은 그대로였고, 같은 데이터의 LoRA(0.89%)는 형식만 배우고 일반 능력은 지켰다. '연산량 99.6% 절감' 은 실측해 보니 메모리(학습 대상 · 옵티마이저) 이야기였고 계산 시간은 약 1/3 만 줄었다. 오후에는 MCP 멀티 서버 클라이언트를 완성해, 체크포인터가 **앞 턴의 조사 자료를 복원해 2턴째 조사를 건너뛰는** 문제를 찾아 고쳤다.
+> **한 줄 요약** — 새 교재 `26. 파인튜닝` 에서 **입력을 바꾸는 프롬프트 엔지니어링**과 **가중치를 바꾸는 파인튜닝**, 원본은 얼리고 1% 미만만 학습하는 **PEFT**(추가형 · 선택형 · 재매개변수화)와 그 대표인 **LoRA**(4000×4000 → 0.4%) · 원본을 4비트로 줄이는 **QLoRA** 를 배웠고, 실습으로 Qwen2.5-0.5B 를 보안 답변 **2건 · 10에폭**으로 전체 파인튜닝했다. 같은 학습을 CPU 에서 다시 돌려 다른 질문에도 물어보니, 모델은 규정이 아니라 **학습 문장 2개를 외웠고**(손실 3.23 → 0.04) 허용 질문에 **'비인가 원격 제어 프로그램을 설치해도 됩니다'** 라고 답했으며 파이썬 정렬 설명도 틀려졌다. 답변 토큰에만 손실을 걸면 질문 문장을 이어 쓰는 현상은 사라졌지만 암기 · 과잉 거절은 그대로였고, 같은 데이터의 LoRA(0.89%)는 형식만 배우고 일반 능력은 지켰다. '연산량 99.6% 절감' 은 실측해 보니 메모리(학습 대상 · 옵티마이저) 이야기였고 계산 시간은 약 1/3 만 줄었다. 오후에는 MCP 멀티 서버 클라이언트를 완성해, 체크포인터가 **앞 턴의 조사 자료를 복원해 2턴째 조사를 건너뛰는** 문제를 찾아 고쳤다.
 
 📂 실습 노트북
 - [`lecture/full_finetuning_security_guard.ipynb`](./lecture/full_finetuning_security_guard.ipynb) — 프롬프트 vs 파인튜닝 · 메모리 · LoRA 직접 구현 · 99.6% 실측 · QLoRA · 실습1 · 🧪 CPU 재현 · 🧪 LoRA 비교 (파인튜닝 교재 p.1~12, 필기 `파인튜닝_실습1`)
 - [`lecture/mcp_multiserver_orchestrator.ipynb`](./lecture/mcp_multiserver_orchestrator.ipynb) — 서버 2개 · 도구 이름 접두사 · 클라이언트 완성 · 🧪 2턴 실행 (Agent 교재 p.174~177, 필기 `multiserver_client.py`)
 - [`lecture/finetune_cpu_repro.py`](./lecture/finetune_cpu_repro.py) · [`lecture/multiserver_client_completed.py`](./lecture/multiserver_client_completed.py) — 터미널에서 돌리는 재현 · 완성 스크립트
 
-🖼️ 그림 → [`lecture/images/`](./lecture/images/) — 🎬 **시뮬레이션 애니메이션(GIF) 6개** (모두 실제 실행 결과로 그림)
+🖼️ 그림 → [`lecture/images/`](./lecture/images/) — 🎬 **시뮬레이션 애니메이션(GIF) 7개** (모두 실제 실행 결과로 그림)
 📖 교재 → `26. 파인튜닝` 교재 **p.1~12** (과정 소개 · 프롬프트 엔지니어링과 파인튜닝의 차이 · 인컨텍스트 러닝 · 파라메트릭 지식 · 4대 지표 비교 · 전체 파인튜닝과 파괴적 망각 · PEFT/LoRA · 로우랭크 재매개변수화 · QLoRA) + 수업 자료 `LoRA 개념.pdf` / `AI Agent` 교재 v2 **p.174~177** (멀티 서버 + LangGraph 통합) — 다음은 파인튜닝 교재 p.13 sLLM 의 대두 배경
 📝 필기 → [`파인튜닝_실습1.ipynb`](./lecture/파인튜닝_실습1.ipynb) (Colab T4 실행본) · [`multiserver_client.py`](./lecture/multiserver_client.py) (진행 중) · `client_architecture.py` · `tool_server_architecture.py` (Day 058 과 같은 파일)
 
@@ -44,7 +44,24 @@ tags: python, llm, fine-tuning, 파인튜닝, full-fine-tuning, peft, lora, qlor
 
 ---
 
-## 2. 전체 파인튜닝 · LoRA · QLoRA (교재 p.9~12 · `LoRA 개념.pdf`)
+## 2. 전체 파인튜닝 · PEFT · LoRA · QLoRA (교재 p.9~12 · `LoRA 개념.pdf`)
+
+### PEFT — 원본은 얼리고 아주 일부만 학습 (p.10~11)
+
+**PEFT**(Parameter-Efficient Fine-Tuning)는 전체 파인튜닝의 **메모리 · 비용**과 **망각** 문제를 피하려고, 사전 학습된 가중치는 그대로 두고 아주 적은 수의 파라미터만 학습하는 방법들의 묶음이다. LoRA 는 그중 가장 많이 쓰이는 한 갈래다.
+
+| 갈래 | 무엇을 학습하나 | 대표 방법 |
+|---|---|---|
+| 추가형 (Additive) | 원본 사이 · 앞에 새 작은 부품을 끼워 그것만 | Adapter · Prefix Tuning · Prompt Tuning · (IA)³ |
+| 선택형 (Selective) | 원본 파라미터 중 일부만 골라 | BitFit (bias 만) · 마지막 몇 층만 |
+| 재매개변수화 (Reparameterization) | 변화량 `ΔW` 를 작은 행렬 곱 `BA` 로 | **LoRA** · AdaLoRA · DoRA |
+| 양자화 + PEFT | 원본은 4비트로 얼리고 LoRA | **QLoRA** |
+
+![PEFT 방법 비교 애니메이션](./lecture/images/anim_07_peft_methods.gif)
+
+🎬 `peft` 라이브러리로 실제 Qwen2.5-0.5B(4억 9,403만 개)에 여러 PEFT 방법을 붙여 센 학습 대상 수 (로그 눈금). LoRA r=8 은 모든 선형층에 붙이면 440만 개(0.89%) · q·v 에만 붙이면 54만 개(0.11%), (IA)³ · Prefix Tuning 12만 개(0.025%), BitFit 2만 7,648개, Prompt Tuning 1만 7,920개. LoRA · (IA)³ · BitFit 은 붙인 직후 출력이 원본과 **똑같고**, Prefix · Prompt Tuning 은 가상 토큰 때문에 바로 달라진다. LoRA 어댑터 파일은 17.6MB — 원본(약 988MB) 하나에 업무별 어댑터를 바꿔 끼울 수 있다.
+
+### LoRA · QLoRA
 
 $$h = W x + B A x, \qquad W\ (d \times k)\ \text{고정}, \quad B\ (d \times r) \cdot A\ (r \times k)\ \text{학습}, \quad r \ll d$$
 
@@ -62,7 +79,7 @@ $$h = W x + B A x, \qquad W\ (d \times k)\ \text{고정}, \quad B\ (d \times r) 
 
 ![메모리 · 계산 애니메이션](./lecture/images/anim_03_memory_budget.gif)
 
-🎬 왼쪽 : 파라미터당 바이트로 어림한 학습 메모리 — 8B 전체 파인튜닝은 약 128GB(교재 '100GB 이상' 과 맞음), LoRA 16GB, QLoRA 약 4GB(묶음 스케일까지 넣으면 4.1~4.5GB). 오른쪽 : 4000×4000 층 3개로 잰 LoRA / 전체 비율 — 학습 대상 · 기울기+Adam 메모리는 0.4% 지만 **한 단계 계산 시간은 66%**(34% 감소 · 이론값 38%)다. 고정된 W 를 지나는 순전파 · 입력 기울기 계산은 그대로 남기 때문이다.
+🎬 왼쪽 : 파라미터당 바이트로 어림한 학습 메모리 — 8B 전체 파인튜닝은 약 128GB(교재 '100GB 이상' 과 맞음), LoRA 16GB, QLoRA 약 4GB(묶음 스케일까지 넣으면 4.1~4.5GB). 오른쪽 : 4000×4000 층 3개로 잰 LoRA / 전체 비율 — 학습 대상 · 기울기+Adam 메모리는 0.4% 지만 **한 단계 계산 시간은 64%**(이번 측정 36% 감소 · 실행마다 23~36% · 이론값 38%)다. 고정된 W 를 지나는 순전파 · 입력 기울기 계산은 그대로 남기 때문이다.
 
 ---
 
@@ -129,7 +146,8 @@ trainer.train()          # 데이터 2건 → 단계당 2건 → 10번 업데이
 |---|---|
 | 프롬프트 vs 파인튜닝 | 입력을 바꿀까 · 가중치를 바꿀까 — 비용은 호출 수에 비례 |
 | 전체 파인튜닝 | 파라미터당 약 16바이트 · 데이터가 적으면 **외우고 망가진다** |
-| LoRA | `h = Wx + BAx` · 학습 대상 · 옵티마이저 메모리 0.4% · 계산 시간은 약 1/3 감소 · 학습 후 `W + BA` 로 합칠 수 있음 |
+| PEFT | 원본은 얼리고 1% 미만만 학습 — 추가형 · 선택형 · 재매개변수화(LoRA) · 양자화(QLoRA) · 어댑터 파일만 따로 저장 |
+| LoRA | `h = Wx + BAx` · 학습 대상 · 옵티마이저 메모리 0.4% · 계산 시간은 1/4~1/3 감소 · 학습 후 `W + BA` 로 합칠 수 있음 |
 | QLoRA | 원본 4비트(스케일 포함 약 4.1~4.5비트) + LoRA |
 | SFT 손실 | 기본값은 질문 토큰까지 학습 → 답변에만 걸면 질문 이어 쓰기는 사라짐 · 암기는 데이터 문제 |
 | 생성 | Qwen2.5 기본은 샘플링 — 비교 · 평가는 `do_sample=False` |
@@ -150,8 +168,9 @@ trainer.train()          # 데이터 2건 → 단계당 2건 → 10번 업데이
 - [x] 필기 SFT 기본값 → system · user 토큰까지 손실 계산(마스킹 0 / 166) → 답변에만 걸어 보니(마스킹 94 / 166) 질문 문장을 이어 쓰는 현상은 사라졌지만 암기 · 과잉 거절은 그대로
 - [x] 교재 p.7 비용이 '기하급수적으로' → 호출 수에 비례(선형)
 - [x] 교재 p.9 망각을 막으려 '가중치 감쇠를 강하게' → 감쇠는 0 쪽으로 당기는 규제라 원래 가중치를 지키지 않음 — 원래 가중치 쪽 규제(L2-SP · EWC) · 일반 데이터 섞기 · 짧은 학습 · PEFT
-- [x] 교재 p.10 '연산량 99.6% 절감' → 99.6% 는 학습 대상 · 기울기 · 옵티마이저 메모리. 계산 시간은 이론 38% · 실측 25~36% 감소
-- [x] 교재 p.10 PEFT 는 원본을 '단 1비트도 건드리지 않는다' → LoRA · 어댑터는 맞지만 BitFit 처럼 원본 bias 를 직접 학습하는 PEFT 도 있음
+- [x] 교재 p.10 '연산량 99.6% 절감' → 99.6% 는 학습 대상 · 기울기 · 옵티마이저 메모리. 계산 시간은 이론 38% · 실측 23~36% 감소
+- [x] 교재 p.10 PEFT 는 원본을 '단 1비트도 건드리지 않는다' → LoRA · (IA)³ · Prefix · Prompt Tuning 은 맞지만 BitFit 처럼 원본 bias 를 직접 학습하는 PEFT 도 있음 (Qwen2.5-0.5B 에서 2만 7,648개)
+- [x] 교재 p.11 'PEFT 의 대표적 아키텍처 = 로우랭크 재매개변수화' → 가장 널리 쓰는 한 갈래 · PEFT 에는 추가형 · 선택형도 있음
 - [x] 교재 p.12 16비트 = '소수점 아래 3~4자리' → 유효숫자 약 3자리 (`1234.5678` → `1235`)
 - [x] 교재 p.12 4비트로 '용량 1/4' → 대략 맞음 · 묶음 스케일 때문에 파라미터당 4.13~4.5비트 (16비트의 26~28%)
 - [x] `LoRA 개념.pdf` A(4000×8) · B(8×4000) · `ABX` → 논문 · peft 표기는 `ΔW = BA` (A = r×입력, B = 출력×r)
@@ -162,12 +181,13 @@ trainer.train()          # 데이터 2건 → 단계당 2건 → 10번 업데이
 
 **직접 해본 것**
 - Qwen 토크나이저로 퓨샷 / 질문만 입력 토큰 세기
-- `LoRALinear` 를 직접 만들어 파라미터 수 · `B=0` 초기화 · 원본 고정 확인, 4000×4000 층 3개로 시간 실측
+- `peft` 로 Qwen2.5-0.5B 에 LoRA · (IA)³ · Prefix · Prompt Tuning 을 붙이고 BitFit 과 함께 학습 대상 수 · 붙인 직후 출력 · 어댑터 파일 크기 비교
+- `LoRALinear` 를 직접 만들어 파라미터 수 · `B=0` 초기화 · 원본 고정 · `W + BA` 합치기 확인, 4000×4000 층 3개로 시간 실측
 - 8GB CPU 에서 전체 파인튜닝 재현 (AdamW 메모리 초과 → Adafactor · 임베딩 고정 · gradient checkpointing)
 - 학습에 없던 질문 · 허용될 만한 질문 · 일반 질문으로 학습 전후 비교, 답변에만 손실을 건 전체 파인튜닝 · LoRA 비교
 - 수업 생성 코드를 시드 4개로 반복 (샘플링 확인) · fp32 첫 단계 기울기로 fp16 업데이트 건너뛰기 횟수 예측
 - MCP 서버 2개(진짜 · 모의) · 도구 이름 접두사 확인 · 오케스트레이터 완성 · 2턴 실행
-- `FuncAnimation` 으로 토큰 비용 · LoRA 저랭크 · 메모리 · 암기 · 전체 vs LoRA · 멀티 서버 흐름 애니메이션
+- `FuncAnimation` 으로 토큰 비용 · LoRA 저랭크 · 메모리 · 암기 · 전체 vs LoRA · 멀티 서버 흐름 · PEFT 방법 비교 애니메이션
 
 **막혔던 부분 / 질문**
 - [ ] 보안 데이터를 100개 이상(허용 / 거절 섞기)으로 늘리고, 학습에 없는 질문으로 평가 — 교재 p.16~ 의 BLEU · ROUGE · BERTScore · LLM-as-a-Judge 로 점수 매기기
@@ -183,7 +203,8 @@ trainer.train()          # 데이터 2건 → 단계당 2건 → 10번 업데이
 ## 🔗 참고 링크
 
 - [LoRA: Low-Rank Adaptation of Large Language Models (Hu et al., 2021)](https://arxiv.org/abs/2106.09685) · [QLoRA (Dettmers et al., 2023)](https://arxiv.org/abs/2305.14314)
-- [TRL SFTTrainer](https://huggingface.co/docs/trl/sft_trainer) · [PEFT LoRA](https://huggingface.co/docs/peft/package_reference/lora)
+- [TRL SFTTrainer](https://huggingface.co/docs/trl/sft_trainer) · [PEFT 라이브러리](https://huggingface.co/docs/peft) · [PEFT LoRA](https://huggingface.co/docs/peft/package_reference/lora)
+- [Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning (Lialin et al., 2023)](https://arxiv.org/abs/2303.15647) — PEFT 갈래 정리
 - [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct)
 - [Transformers 혼합 정밀도 학습](https://huggingface.co/docs/transformers/perf_train_gpu_one)
 - [Model Context Protocol](https://modelcontextprotocol.io/specification) · [LangChain MCP](https://docs.langchain.com/oss/python/langchain/mcp)
