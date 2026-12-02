@@ -2736,7 +2736,7 @@
         "pydantic-ai",
         "AsyncSqliteSaver"
       ],
-      "lecture": 24,
+      "lecture": 25,
       "review": 0,
       "exists": true
     },
