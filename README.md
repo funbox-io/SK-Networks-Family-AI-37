@@ -14,11 +14,11 @@
 
 ## 🕘 최근 기록
 
+- **Day 061** · [2026-12-03 (목)](days/2026-12-03/) — _(제목 작성 전)_
 - **Day 059** · [2026-12-01 (화)](days/2026-12-01/) — 파인튜닝 1일차 — 프롬프트 엔지니어링 vs 파인튜닝 · 전체 파인튜닝 · PEFT · LoRA · QLoRA · Qwen2.5-0.5B 사내 보안 답변 SFT (CPU 재현 · 암기 · 망각) / MCP 2일차 — 멀티 서버 + LangGraph 오케스트레이터
 - **Day 058** · [2026-11-30 (월)](days/2026-11-30/) — LLM 13일차 — MCP(Model Context Protocol) · 호스트 · 클라이언트 · 서버 3계층 · JSON-RPC 2.0 over stdio · MCPServer 도구 서버 · MCPAdapter 클라이언트 · 데이터 계약(Pydantic) · 메인 가드
 - **Day 057** · [2026-11-27 (금)](days/2026-11-27/) — LLM 12일차 — PydanticAI Agent 로 LLM 출력 구조화(output_type · 검사 · 재시도) · 서울시 상권 분석 멀티 에이전트 1단계(CSV → MySQL 파이프라인) · 2단계(재구성 → NL2SQL → 실행 → 보고서)
 - **Day 056** · [2026-11-26 (목)](days/2026-11-26/) — LLM 11일차 — 수업 흐름도(RAG.png)대로 실습8 완성 · 분류 → (검색) → 하나의 answer_node · 비동기 · AsyncSqliteSaver 체크포인팅 · exit 루프
-- **Day 055** · [2026-11-25 (수)](days/2026-11-25/) — LLM 10일차 — 체크포인팅(Checkpoint · Checkpointing · Checkpointer) · AsyncSqliteSaver · thread_id 대화 기억 · MySQL AIOMySQLSaver · 조건부 분기 + 비동기 + 체크포인팅 RAG 챗봇
 
 ---
 
@@ -109,7 +109,7 @@
 | 058 | 14주 | [11-30 (월)](days/2026-11-30/) | LLM 13일차 — MCP(Model Context Protocol) · 호스트 · 클라이언트 · 서버 3계층 · JSON-RPC 2.0 over stdio · MCPServer 도구 서버 · MCPAdapter 클라이언트 · 데이터 계약(Pydantic) · 메인 가드 | 📄 11 | – |
 | 059 | 14주 | [12-01 (화)](days/2026-12-01/) | 파인튜닝 1일차 — 프롬프트 엔지니어링 vs 파인튜닝 · 전체 파인튜닝 · PEFT · LoRA · QLoRA · Qwen2.5-0.5B 사내 보안 답변 SFT (CPU 재현 · 암기 · 망각) / MCP 2일차 — 멀티 서버 + LangGraph 오케스트레이터 | 📄 25 | – |
 | 060 | 14주 | 12-02 (수) |  |  |  |
-| 061 | 14주 | 12-03 (목) |  |  |  |
+| 061 | 14주 | [12-03 (목)](days/2026-12-03/) | _(작성 전)_ | – | – |
 | 062 | 14주 | 12-04 (금) |  |  |  |
 | 063 | 15주 | 12-07 (월) |  |  |  |
 | 064 | 15주 | 12-08 (화) |  |  |  |
@@ -261,4 +261,4 @@ python3 .setup/scripts/build_index.py          # 진도표만 다시 만들기
 3. `days/<날짜>/README.md` 맨 위 `title:` 에 그날 주제를 한 줄 적습니다. → 진도표에 그대로 표시됩니다.
 4. push 하면 GitHub Actions 가 진도표와 웹사이트를 알아서 갱신합니다.
 
-<sub>이 문서는 <code>.setup/scripts/build_index.py</code> 가 자동으로 만듭니다. 직접 고치지 마세요. (마지막 갱신 2026-12-02)</sub>
+<sub>이 문서는 <code>.setup/scripts/build_index.py</code> 가 자동으로 만듭니다. 직접 고치지 마세요. (마지막 갱신 2026-12-03)</sub>
