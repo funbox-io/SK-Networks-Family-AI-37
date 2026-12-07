@@ -62,15 +62,35 @@ kept = img1.copy(); kept.thumbnail((224, 224))  # kept.size = (224, 148) : 비�
 ## 3. 합성곱 — 필터를 밀며 곱해 더하기 (교재 p.9~15 · 필기 실습1)
 
 ```python
-def convolution_2d(input_matrix, kernel):        # 필기 그대로
-    H, W = input_matrix.shape; FH, FW = kernel.shape
-    OH, OW = H - FH + 1, W - FW + 1               # 교재 p.14
-    output_matrix = np.zeros((OH, OW))
-    for r in range(OH):
-        for c in range(OW):
-            window = input_matrix[r:r+FH, c:c+FW]
-            output_matrix[r, c] = np.sum(window * kernel)
-    return output_matrix
+import numpy as np
+
+def convolution_2d(input_matrix, kernel):
+    '''2차원 합성곱(교차 상관) — 필터를 한 칸씩 밀며 겹친 칸끼리 곱해 모두 더한다 (stride 1 · 패딩 0)'''
+    H, W = input_matrix.shape                 # 입력의 높이 · 너비          예) 5, 5
+    FH, FW = kernel.shape                     # 필터의 높이 · 너비          예) 3, 3
+    OH = H - FH + 1                           # 필터가 세로로 놓일 수 있는 위치 수 (교재 p.14) 예) 5 - 3 + 1 = 3
+    OW = W - FW + 1                           # 필터가 가로로 놓일 수 있는 위치 수           예) 3
+    output_matrix = np.zeros((OH, OW))        # 결과를 담을 (3, 3) 그릇 — 실수(float)라 결과가 -4. 처럼 나온다
+    for r in range(OH):                       # 필터의 위쪽 끝 행 : 0 → 1 → 2 (아래로 한 칸씩)
+        for c in range(OW):                   # 필터의 왼쪽 끝 열 : 0 → 1 → 2 (오른쪽으로 한 칸씩)
+            window = input_matrix[r:r+FH, c:c+FW]           # ① 필터와 겹치는 3×3 영역 잘라내기(윈도우)
+            output_matrix[r, c] = np.sum(window * kernel)   # ② 같은 자리끼리 곱하고(* : 원소별 곱) 9개를 모두 더함
+    return output_matrix                      # 특징 맵(feature map) — 모양 (OH, OW)
+
+img = np.array([[1, 2, 3, 0, 1],              # 필기의 (5, 5) 가상 입력 이미지
+                [0, 1, 2, 4, 0],
+                [1, 0, 1, 2, 3],
+                [3, 2, 0, 1, 0],
+                [0, 1, 4, 2, 1]])
+kernel = np.array([[1, 0, -1],                # (3, 3) 세로 윤곽선 필터 : 왼쪽 열 − 오른쪽 열
+                   [1, 0, -1],                #   → 왼쪽이 밝고 오른쪽이 어두우면 큰 값
+                   [1, 0, -1]])
+print(convolution_2d(img, kernel))            # [[-4. -3.  2.] [ 1. -4.  0.] [-1. -2.  1.]]
+
+# r=0, c=0 일 때 한 번 따라가기
+#   window          = img[0:3, 0:3] = [[1, 2, 3], [0, 1, 2], [1, 0, 1]]
+#   window * kernel =                 [[1, 0, -3], [0, 0, -2], [1, 0, -1]]
+#   np.sum(...)     = 1 - 3 - 2 + 1 - 1 = -4  → output_matrix[0, 0]
 ```
 
 ![합성곱 슬라이딩 애니메이션](./lecture/images/anim_02_convolution_sliding.gif)
