@@ -16,7 +16,7 @@
 
 - **Day 067** · [2026-12-11 (금)](days/2026-12-11/) — 팀 프로젝트 — 의류 코디 추천 챗봇(RAG) 리뷰 · 수집 데이터 · 전처리 청크 · Qdrant 벡터 DB · LangGraph 6노드 · Streamlit 앱 (API 키 없이 확인)
 - **Day 066** · [2026-12-10 (목)](days/2026-12-10/) — _(제목 작성 전)_
-- **Day 065** · [2026-12-09 (수)](days/2026-12-09/) — _(제목 작성 전)_
+- **Day 065** · [2026-12-09 (수)](days/2026-12-09/) — 생성 모델 — 분별 모델 vs 생성 모델 · GAN(DCGAN)으로 MNIST 숫자 만들기 · GAN 의 문제점(기울기 소실 · 모드 붕괴 · 진동)과 개선 모델 · Stable Diffusion text-to-image · image-to-image (SDXL-Turbo 필기 → sd-turbo CPU 재현) · BLIP 캡셔닝 · ITM / ITC 검색 · VQA
 - **Day 064** · [2026-12-08 (화)](days/2026-12-08/) — 멀티모달 2일차 — 풀링 실습 · 완전 연결 계층 · 활성화 함수(sigmoid · softmax) · 대표 이미지 분류 모델(VGG16 · ResNet · MobileNet · EfficientNet · ViT) · YOLO26 객체 탐지 · BLIP 이미지 캡셔닝 · ViT 임베딩 · CLIP 제로샷
 - **Day 063** · [2026-12-07 (월)](days/2026-12-07/) — 멀티모달 1일차 — 컴퓨터 비전 · 이미지 = 숫자 배열 · PIL · CNN 합성곱(교차 상관) · stride · 3차원 합성곱 · 패딩 · 풀링 · 사전 학습 ResNet-50 vs ViT 이미지 분류 · 특징 맵
 
@@ -113,7 +113,7 @@
 | 062 | 14주 | [12-04 (금)](days/2026-12-04/) | _(작성 전)_ | – | – |
 | 063 | 15주 | [12-07 (월)](days/2026-12-07/) | 멀티모달 1일차 — 컴퓨터 비전 · 이미지 = 숫자 배열 · PIL · CNN 합성곱(교차 상관) · stride · 3차원 합성곱 · 패딩 · 풀링 · 사전 학습 ResNet-50 vs ViT 이미지 분류 · 특징 맵 | 📄 15 | – |
 | 064 | 15주 | [12-08 (화)](days/2026-12-08/) | 멀티모달 2일차 — 풀링 실습 · 완전 연결 계층 · 활성화 함수(sigmoid · softmax) · 대표 이미지 분류 모델(VGG16 · ResNet · MobileNet · EfficientNet · ViT) · YOLO26 객체 탐지 · BLIP 이미지 캡셔닝 · ViT 임베딩 · CLIP 제로샷 | 📄 23 | – |
-| 065 | 15주 | [12-09 (수)](days/2026-12-09/) | _(작성 전)_ | 📄 19 | – |
+| 065 | 15주 | [12-09 (수)](days/2026-12-09/) | 생성 모델 — 분별 모델 vs 생성 모델 · GAN(DCGAN)으로 MNIST 숫자 만들기 · GAN 의 문제점(기울기 소실 · 모드 붕괴 · 진동)과 개선 모델 · Stable Diffusion text-to-image · image-to-image (SDXL-Turbo 필기 → sd-turbo CPU 재현) · BLIP 캡셔닝 · ITM / ITC 검색 · VQA | 📄 19 | – |
 | 066 | 15주 | [12-10 (목)](days/2026-12-10/) | _(작성 전)_ | – | – |
 
 </details>
