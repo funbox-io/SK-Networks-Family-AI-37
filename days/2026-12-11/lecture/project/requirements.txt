@@ -1,0 +1,19 @@
+openai==3.60.0
+chromadb==1.5.9
+# langchain-qdrant 1.2.0은 qdrant-client<1.16.0,>=1.15.1을 요구하지만,
+# build_db_qdrant.py로 만든 qdrant_db는 qdrant-client 1.20.0으로 만들어져서
+# 1.15.1로는 기존 컬렉션 설정을 읽지 못합니다(검증함). 그래서 1.20.0으로 고정합니다.
+# (langchain-qdrant는 이 파일에 넣지 않고 requirements-extra.txt에 따로 둡니다.
+#  같은 pip 설치 트랜잭션에 넣으면 버전 충돌로 설치가 실패합니다. README.md 참고.)
+qdrant-client==1.20.0
+python-dotenv==1.2.2
+pytest==9.1.1
+langchain==1.5.2
+langchain-core==1.9.2
+langgraph==1.2.24
+langchain-openai==1.8.8
+langchain-chroma==1.2.0
+streamlit==1.64.0
+requests==2.34.2
+streamlit-js-eval==1.0.0
+pywebview==6.2.1

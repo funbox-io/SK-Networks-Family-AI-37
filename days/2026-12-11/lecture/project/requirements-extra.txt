@@ -1,0 +1,6 @@
+# langchain-qdrant는 qdrant-client<1.16.0,>=1.15.1을 요구하지만,
+# 우리 qdrant_db는 qdrant-client 1.20.0으로 만들어져서 그보다 낮은 버전으로는
+# 못 읽습니다. requirements.txt와 같은 설치 명령에 같이 넣으면 pip가
+# 버전 충돌로 설치를 거부하므로, 이 파일은 반드시 "--no-deps"로 따로 설치하세요.
+# (설치 순서는 README.md 참고: requirements.txt 먼저, 이 파일은 그 다음에 --no-deps로)
+langchain-qdrant==1.2.0
