@@ -5,9 +5,9 @@
   "end": "2027-03-03",
   "totalHours": 960,
   "dailyHours": "주중 09:00 ~ 18:00 (1일 8시간)",
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "total": 120,
-  "done": 57,
+  "done": 58,
   "passed": 67,
   "phases": [
     {
@@ -2972,7 +2972,7 @@
       "phaseKey": "app",
       "title": "",
       "tags": [],
-      "lecture": 0,
+      "lecture": 4,
       "review": 0,
       "exists": true
     },
