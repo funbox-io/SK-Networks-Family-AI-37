@@ -1,0 +1,26 @@
+[theme]
+base = "dark"
+# 생성형.png 시안: 따뜻한 차콜 배경 + 테라코타 포인트
+primaryColor = "#C96442"
+backgroundColor = "#1F1E1D"
+secondaryBackgroundColor = "#2B2A28"
+textColor = "#ECEAE6"
+borderColor = "#3A3936"
+orangeColor = "#D97757"
+grayColor = "#A3A09A"
+showWidgetBorder = true
+baseRadius = "large"
+buttonRadius = "full"
+font = "'Noto Sans KR':https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap"
+headingFontWeights = [500, 500, 500, 500, 500, 500]
+linkUnderline = false
+
+[theme.sidebar]
+backgroundColor = "#191817"
+secondaryBackgroundColor = "#2B2A28"
+textColor = "#ECEAE6"
+borderColor = "#3A3936"
+
+[client]
+# 오른쪽 위 Deploy 버튼 등 개발자 메뉴 숨김
+toolbarMode = "minimal"
