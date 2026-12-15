@@ -2,8 +2,8 @@ name: 수업일 폴더 자동 생성
 
 on:
   schedule:
-    # 매일 23:00 UTC = 다음날 08:00 KST (월~금 아침)
-    - cron: "0 23 * * 0-4"
+    # 매일 00:00 UTC = 09:00 KST (월~금 아침)
+    - cron: "0 0 * * 1-5"
   workflow_dispatch:
 
 permissions:
