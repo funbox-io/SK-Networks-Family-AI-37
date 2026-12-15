@@ -1,0 +1,22 @@
+p.green {color: green;}
+
+/* class="red-text"인 태그들에 대한 스타일 적용 */
+.red-text {color: red;}
+
+/* ID 선택자 적용 */
+#main-header {background-color: yellow;}
+
+/* ID 선택자 */
+#main-title {
+    color: red;
+}
+
+/* Class 선택자 */
+.sub-title {
+    color: blue; 
+}
+
+/* 태그 선택자 */
+p {
+    color: green;
+}

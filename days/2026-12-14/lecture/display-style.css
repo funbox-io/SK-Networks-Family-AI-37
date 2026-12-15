@@ -1,0 +1,55 @@
+/* 박스 크기 설정 */
+* {
+    box-sizing: border-box;
+}
+
+/* body 태그 설정 */
+body {
+    background-color: #f8fafc;;
+}
+
+/* 공통 요소: section 태그 설정 */
+section {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 24px;
+}
+
+/* 1. display: block 속성 부여 */
+.box-block {
+    display: block;
+    width: 220px;
+    height: 50px;
+    margin: 12px 0;
+    padding: 10px;
+    background-color: #dbeafe;
+    border: 2px solid #2563eb;
+}
+
+/* 2. display: inline 속성 부여 */
+.box-inline {
+    display: inline;
+    width: 220px;       /* 무시됨 */
+    height: 100px;      /* 무시됨 */
+    margin-top: 50px;   /* 무시됨 */
+    margin-bottom: 50px;/* 무시됨 */
+    margin-left: 10px;  /* 적용됨 */
+    margin-right: 10px; /* 적용됨 */
+    padding: 6px 12px;
+    background-color: #fef3c7;
+    border: 2px solid #d97706;
+}
+
+/* 3. display: inline-block 속성 부여 */
+.box-inline-block {
+    display: inline-block;
+    width: 180px;
+    height: 50px;
+    margin: 12px 8px;
+    padding: 10px;
+    background-color: #dcfce7;
+    border: 2px solid #16a34a;
+    text-align: center;
+}

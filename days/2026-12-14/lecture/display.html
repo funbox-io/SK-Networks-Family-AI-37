@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS display 기초 실습</title>
+    <!-- HTML과 CSS 연결 -->
+    <link rel="stylesheet" href="display-style.css"> 
+</head>
+<body>
+    <section>      
+        <h2>1. display: block (한 줄 독점 + 크기/여백 모두 적용)</h2>
+        <div class="box-block">Block 요소 1</div>
+        <div class="box-block">Block 요소 2</div>
+        <span class="box-block">span이지만 block으로 변경됨</span>
+    </section>
+
+    <section>
+        <h2>2. display: inline (나란히 배치 + width/height/상하 margin 무시)</h2>
+        <span class="box-inline">Inline 요소 1</span>
+        <span class="box-inline">Inline 요소 2</span>
+        <div class="box-inline">div지만 inline으로 변경됨</div>
+    </section>
+
+    <section>
+        <h2>3. display: inline-block (나란히 배치 + 크기/여백 모두 적용)</h2>
+        <div class="box-inline-block">Inline-Block 1</div>
+        <div class="box-inline-block">Inline-Block 2</div>
+        <div class="box-inline-block">Inline-Block 3</div>
+    </section>
+</body>
+</html>

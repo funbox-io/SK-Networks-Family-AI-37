@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p.blue {color: blue;}
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- p 태그에 인라인 스타일 적용 -->
+    <p style="color: red; font-size: 20px;">이 글자만 빨강고 크게 보입니다.</p>
+    <!-- 내부 스타일 시트 적용 -->
+    <p class="blue">이 문장은 파랗게 보입니다.</p>
+    <!-- 외부 스타일 시트 적용 -->
+    <p class="green">이 문장은 어떤 색으로 어떻게 보이나요?</p>
+
+    <!-- 동일한 클래스를 가진 서로 다른 태그에 대한 스타일 적용 -->
+    <div class="red-text">이 글자는 빨개집니다.</div>
+    <p class="red-text">이 본문도 빨개집니다.</p>
+
+    <!-- ID 선택자 적용 -->
+    <div id="main-header">웹사이트의 메인 상단 바입니다.</div>
+
+    <!-- 우선 순위 적용 -->
+    <p id="main-title" class="sub-title" style="color:aqua">이 텍스트는 빨간색(red)으로 출력됩니다.</p>     
+
+</body>
+</html>
