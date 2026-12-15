@@ -5,10 +5,10 @@
   "end": "2027-03-03",
   "totalHours": 960,
   "dailyHours": "주중 09:00 ~ 18:00 (1일 8시간)",
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "total": 120,
   "done": 59,
-  "passed": 68,
+  "passed": 69,
   "phases": [
     {
       "name": "프로그래밍과 데이터 기초",
