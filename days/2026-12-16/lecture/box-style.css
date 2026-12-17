@@ -1,0 +1,54 @@
+/* body 태그 영역 전체에 대한 기본 설정 */
+body {    
+    padding: 20px;
+    background-color: #f8fafc;
+}
+
+/* section 태그에 대한 기본 설정 */
+section {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    padding: 20px;
+    margin-bottom: 24px;
+}
+
+/* h2 태그에 대한 기본 설정 */
+h2 {
+    font-family: "Malgun Gothic", sans-serif;
+    margin-top: 0;
+    font-size: 18px;
+}
+
+/* 박스 모델 4요소 (Margin -> Border -> Padding -> Content) */
+
+/* class='box-model' 태그에 대한 설정  */
+.box-model {
+    width: 240px;                 /* Content 너비 */
+    height: 60px;                 /* Content 높이 */
+    padding: 20px;                /* 안쪽 여백 */
+    border: 6px solid #2563eb;  /* 테두리 */
+    margin: 24px;                 /* 바깥 여백 */
+    background-color: #dbeafe;
+}
+
+/* class=size-box인 태그에 대한 설정 */
+.size-box {
+    width: 240px;
+    padding: 20px;
+    border: 10px solid #475569;
+    margin-bottom: 12px;
+}
+
+/* class=content-box인 태그에 대한 설정  */
+.content-box {
+    box-sizing: content-box;
+    background-color: #fee2e2;
+    border-color: #dc2626;
+}
+
+/* class=border-box인 태그에 대한 설정 => 실무 표준 */
+.border-box {
+    box-sizing: border-box;
+    background-color: #dcfce7;
+    border-color: #16a34a;
+}

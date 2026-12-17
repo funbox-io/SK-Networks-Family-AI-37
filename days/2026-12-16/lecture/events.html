@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이벤트와 이벤트 처리기</title>
+    <link rel="stylesheet" href="events-style.css">
+    <script src="events-script.js" defer></script>
+
+</head>
+<body>
+    <h2>DOM 이벤트 처리기 실습</h2>
+    <p>F12를 눌러 <strong>Console</strong> 탭에서 실시간 이벤트 로그를 확인하세요.</p>
+
+    <div class="card">
+        <form id="item-form">
+            <div class="form-group">
+                <label for="item-input">항목 입력: </label>
+                <input type="text" id="item-input" placeholder="할 일을 입력하고 Enter (ESC: 지우기)" autocomplete="off">
+                <button type="submit" id="add-btn">추가</button>                                
+            </div>
+        </form>
+
+        <ul id="item-list">
+                <!-- 자바스크립트로 동적 생성된 li 객체가 추가됩니다 -->
+        </ul>
+
+    </div>
+    
+</body>
+</html>

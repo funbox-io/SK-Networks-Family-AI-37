@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS 박스 모델 기초 실습</title>
+    <link rel="stylesheet" href="box-style.css">
+</head>
+<body>
+    <section>
+        <h2>1. 박스 모델 4요소 확인 (F12 개발자 도구 → Computed 탭)</h2>
+        <div class="box-model">Content 영역 (240px × 60px)</div>
+    </section>
+
+    <section>
+        <h2>2. box-sizing 비교 (동일하게 width: 240px 지정)</h2>
+        <div class="size-box content-box">content-box (실제 너비: 300px)</div>
+        <div class="size-box border-box">border-box (실제 너비: 240px)</div>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+.card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+input[type="text"] {
+  width: 65%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+li {
+  display: block;
+  background: #f4f4f4;
+  margin-bottom: 5px;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+/* inline 요소인 span을 inline-block으로 변경해 너비(width) 지정 */
+li span {
+  display: inline-block;
+  width: 80%;
+  vertical-align: middle;
+}
+
+/* 삭제 버튼도 inline-block으로 나란히 배치 */
+.delete-btn {
+  display: inline-block;
+  width: 18%;
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 6px 0;
+  cursor: pointer;
+  vertical-align: middle;
+}
