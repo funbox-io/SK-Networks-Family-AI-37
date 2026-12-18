@@ -14,7 +14,7 @@
 
 ## 🕘 최근 기록
 
-- **Day 072** · [2026-12-18 (금)](days/2026-12-18/) — _(제목 작성 전)_
+- **Day 072** · [2026-12-18 (금)](days/2026-12-18/) — Django 2일차 — include · urls.py · View(render) · Template · auto_now / auto_now_add 마이그레이션 + BERT 파인튜닝 — NSMC 감성 분석 (다국어 BERT · KLUE BERT · KcELECTRA)
 - **Day 071** · [2026-12-17 (목)](days/2026-12-17/) — Django 1일차 — MTV 구조 · startproject · startapp · 프로젝트 폴더 구조 · settings.py(INSTALLED_APPS · SECRET_KEY · DEBUG · 언어 · 시간대) · runserver · Post 모델 · makemigrations · migrate · ORM · 관리자 페이지
 - **Day 070** · [2026-12-16 (수)](days/2026-12-16/) — JavaScript 2일차 — 함수 선언 · 호출 · return · 매개변수와 인수 · 기본값 · 스코프(전역 · 함수 · 블록) · 함수 표현식 · 화살표 함수 · 콜백 · 이벤트 리스너 · 이벤트 객체 · preventDefault
 - **Day 069** · [2026-12-15 (화)](days/2026-12-15/) — JavaScript 1일차 — 브라우저와 자바스크립트 · 기본 입출력 · 내부 / 외부 실행 · DOM 트리 · 이름 규칙 · 엄격 모드 · 변수(let · const · var) · 자료형 · 연산자(== vs ===) · 조건문 · 반복문(for · for…of · break · continue)
@@ -128,7 +128,7 @@
 | 069 | 16주 | [12-15 (화)](days/2026-12-15/) | JavaScript 1일차 — 브라우저와 자바스크립트 · 기본 입출력 · 내부 / 외부 실행 · DOM 트리 · 이름 규칙 · 엄격 모드 · 변수(let · const · var) · 자료형 · 연산자(== vs ===) · 조건문 · 반복문(for · for…of · break · continue) | 📄 20 | – |
 | 070 | 16주 | [12-16 (수)](days/2026-12-16/) | JavaScript 2일차 — 함수 선언 · 호출 · return · 매개변수와 인수 · 기본값 · 스코프(전역 · 함수 · 블록) · 함수 표현식 · 화살표 함수 · 콜백 · 이벤트 리스너 · 이벤트 객체 · preventDefault | 📄 27 | – |
 | 071 | 16주 | [12-17 (목)](days/2026-12-17/) | Django 1일차 — MTV 구조 · startproject · startapp · 프로젝트 폴더 구조 · settings.py(INSTALLED_APPS · SECRET_KEY · DEBUG · 언어 · 시간대) · runserver · Post 모델 · makemigrations · migrate · ORM · 관리자 페이지 | 📄 29 | – |
-| 072 | 16주 | [12-18 (금)](days/2026-12-18/) | _(작성 전)_ | 📄 28 | – |
+| 072 | 16주 | [12-18 (금)](days/2026-12-18/) | Django 2일차 — include · urls.py · View(render) · Template · auto_now / auto_now_add 마이그레이션 + BERT 파인튜닝 — NSMC 감성 분석 (다국어 BERT · KLUE BERT · KcELECTRA) | 📄 33 | – |
 | 073 | 17주 | 12-21 (월) |  |  |  |
 | 074 | 17주 | 12-22 (화) |  |  |  |
 | 075 | 17주 | 12-23 (수) |  |  |  |
