@@ -14,11 +14,11 @@
 
 ## 🕘 최근 기록
 
+- **Day 072** · [2026-12-18 (금)](days/2026-12-18/) — _(제목 작성 전)_
 - **Day 071** · [2026-12-17 (목)](days/2026-12-17/) — Django 1일차 — MTV 구조 · startproject · startapp · 프로젝트 폴더 구조 · settings.py(INSTALLED_APPS · SECRET_KEY · DEBUG · 언어 · 시간대) · runserver · Post 모델 · makemigrations · migrate · ORM · 관리자 페이지
 - **Day 070** · [2026-12-16 (수)](days/2026-12-16/) — JavaScript 2일차 — 함수 선언 · 호출 · return · 매개변수와 인수 · 기본값 · 스코프(전역 · 함수 · 블록) · 함수 표현식 · 화살표 함수 · 콜백 · 이벤트 리스너 · 이벤트 객체 · preventDefault
 - **Day 069** · [2026-12-15 (화)](days/2026-12-15/) — JavaScript 1일차 — 브라우저와 자바스크립트 · 기본 입출력 · 내부 / 외부 실행 · DOM 트리 · 이름 규칙 · 엄격 모드 · 변수(let · const · var) · 자료형 · 연산자(== vs ===) · 조건문 · 반복문(for · for…of · break · continue)
 - **Day 068** · [2026-12-14 (월)](days/2026-12-14/) — CSS 1일차 — HTML 과 CSS · 스타일 적용 3가지(인라인 · 내부 · 외부) · 선택자(전체 · 태그 · 클래스 · 아이디) · 우선순위와 캐스케이딩(!important · 명시도 · 소스 순서) · 텍스트 · 글꼴 · 박스 모델 · box-sizing · 테두리 · 여백 · display
-- **Day 067** · [2026-12-11 (금)](days/2026-12-11/) — 팀 프로젝트 — 의류 코디 추천 챗봇(RAG) 리뷰 · 수집 데이터 · 전처리 청크 · Qdrant 벡터 DB · LangGraph 6노드 · Streamlit 앱 (API 키 없이 확인)
 
 ---
 
@@ -128,7 +128,7 @@
 | 069 | 16주 | [12-15 (화)](days/2026-12-15/) | JavaScript 1일차 — 브라우저와 자바스크립트 · 기본 입출력 · 내부 / 외부 실행 · DOM 트리 · 이름 규칙 · 엄격 모드 · 변수(let · const · var) · 자료형 · 연산자(== vs ===) · 조건문 · 반복문(for · for…of · break · continue) | 📄 20 | – |
 | 070 | 16주 | [12-16 (수)](days/2026-12-16/) | JavaScript 2일차 — 함수 선언 · 호출 · return · 매개변수와 인수 · 기본값 · 스코프(전역 · 함수 · 블록) · 함수 표현식 · 화살표 함수 · 콜백 · 이벤트 리스너 · 이벤트 객체 · preventDefault | 📄 27 | – |
 | 071 | 16주 | [12-17 (목)](days/2026-12-17/) | Django 1일차 — MTV 구조 · startproject · startapp · 프로젝트 폴더 구조 · settings.py(INSTALLED_APPS · SECRET_KEY · DEBUG · 언어 · 시간대) · runserver · Post 모델 · makemigrations · migrate · ORM · 관리자 페이지 | 📄 29 | – |
-| 072 | 16주 | 12-18 (금) |  |  |  |
+| 072 | 16주 | [12-18 (금)](days/2026-12-18/) | _(작성 전)_ | – | – |
 | 073 | 17주 | 12-21 (월) |  |  |  |
 | 074 | 17주 | 12-22 (화) |  |  |  |
 | 075 | 17주 | 12-23 (수) |  |  |  |
@@ -261,4 +261,4 @@ python3 .setup/scripts/build_index.py          # 진도표만 다시 만들기
 3. `days/<날짜>/README.md` 맨 위 `title:` 에 그날 주제를 한 줄 적습니다. → 진도표에 그대로 표시됩니다.
 4. push 하면 GitHub Actions 가 진도표와 웹사이트를 알아서 갱신합니다.
 
-<sub>이 문서는 <code>.setup/scripts/build_index.py</code> 가 자동으로 만듭니다. 직접 고치지 마세요. (마지막 갱신 2026-12-17)</sub>
+<sub>이 문서는 <code>.setup/scripts/build_index.py</code> 가 자동으로 만듭니다. 직접 고치지 마세요. (마지막 갱신 2026-12-18)</sub>
