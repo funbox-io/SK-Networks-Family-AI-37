@@ -6,7 +6,7 @@
 |:--|:--|
 | 📅 **교육기간** | 2026-09-04 ~ 2027-03-03 · **120일 / 960시간** |
 | ⏰ **교육시간** | 주중 09:00 ~ 18:00 (1일 8시간) |
-| 📈 **기록 진행률** | `███████████░░░░░░░░░` **64 / 120일 (53%)** |
+| 📈 **기록 진행률** | `███████████░░░░░░░░░` **65 / 120일 (54%)** |
 | 🌐 **웹으로 보기** | [https://funbox-io.github.io/SK-Networks-Family-AI-37/](https://funbox-io.github.io/SK-Networks-Family-AI-37/) — 검색 · 교과목 필터 |
 | 📖 **설정 · 사용법** | [.setup/SETUP.md](.setup/SETUP.md) |
 
@@ -119,7 +119,7 @@
 </details>
 
 <details open>
-<summary><b>AI 활용 애플리케이션 개발</b> · 2026-12-11 ~ 2027-01-05 · 6/16일 기록됨</summary>
+<summary><b>AI 활용 애플리케이션 개발</b> · 2026-12-11 ~ 2027-01-05 · 7/16일 기록됨</summary>
 
 | Day | 주차 | 날짜 | 주제 | 수업 | 복습 |
 |:-:|:-:|:--|:--|:-:|:-:|
@@ -129,7 +129,7 @@
 | 070 | 16주 | [12-16 (수)](days/2026-12-16/) | JavaScript 2일차 — 함수 선언 · 호출 · return · 매개변수와 인수 · 기본값 · 스코프(전역 · 함수 · 블록) · 함수 표현식 · 화살표 함수 · 콜백 · 이벤트 리스너 · 이벤트 객체 · preventDefault | 📄 27 | – |
 | 071 | 16주 | [12-17 (목)](days/2026-12-17/) | Django 1일차 — MTV 구조 · startproject · startapp · 프로젝트 폴더 구조 · settings.py(INSTALLED_APPS · SECRET_KEY · DEBUG · 언어 · 시간대) · runserver · Post 모델 · makemigrations · migrate · ORM · 관리자 페이지 | 📄 29 | – |
 | 072 | 16주 | [12-18 (금)](days/2026-12-18/) | Django 2일차 — include · urls.py · View(render) · Template · auto_now / auto_now_add 마이그레이션 + BERT 파인튜닝 — NSMC 감성 분석 (다국어 BERT · KLUE BERT · KcELECTRA) | 📄 33 | – |
-| 073 | 17주 | [12-21 (월)](days/2026-12-21/) | _(작성 전)_ | – | – |
+| 073 | 17주 | [12-21 (월)](days/2026-12-21/) | _(작성 전)_ | 📄 5 | – |
 | 074 | 17주 | 12-22 (화) |  |  |  |
 | 075 | 17주 | 12-23 (수) |  |  |  |
 | 076 | 17주 | 12-24 (목) |  |  |  |

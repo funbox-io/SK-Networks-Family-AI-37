@@ -7,7 +7,7 @@
   "dailyHours": "주중 09:00 ~ 18:00 (1일 8시간)",
   "generated": "2026-12-21",
   "total": 120,
-  "done": 64,
+  "done": 65,
   "passed": 73,
   "phases": [
     {
@@ -3378,7 +3378,7 @@
       "phaseKey": "app",
       "title": "",
       "tags": [],
-      "lecture": 0,
+      "lecture": 5,
       "review": 0,
       "exists": true
     },
