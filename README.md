@@ -6,7 +6,7 @@
 |:--|:--|
 | 📅 **교육기간** | 2026-09-04 ~ 2027-03-03 · **120일 / 960시간** |
 | ⏰ **교육시간** | 주중 09:00 ~ 18:00 (1일 8시간) |
-| 📈 **기록 진행률** | `███████████░░░░░░░░░` **65 / 120일 (54%)** |
+| 📈 **기록 진행률** | `███████████░░░░░░░░░` **66 / 120일 (55%)** |
 | 🌐 **웹으로 보기** | [https://funbox-io.github.io/SK-Networks-Family-AI-37/](https://funbox-io.github.io/SK-Networks-Family-AI-37/) — 검색 · 교과목 필터 |
 | 📖 **설정 · 사용법** | [.setup/SETUP.md](.setup/SETUP.md) |
 
@@ -119,7 +119,7 @@
 </details>
 
 <details open>
-<summary><b>AI 활용 애플리케이션 개발</b> · 2026-12-11 ~ 2027-01-05 · 7/16일 기록됨</summary>
+<summary><b>AI 활용 애플리케이션 개발</b> · 2026-12-11 ~ 2027-01-05 · 8/16일 기록됨</summary>
 
 | Day | 주차 | 날짜 | 주제 | 수업 | 복습 |
 |:-:|:-:|:--|:--|:-:|:-:|
@@ -130,7 +130,7 @@
 | 071 | 16주 | [12-17 (목)](days/2026-12-17/) | Django 1일차 — MTV 구조 · startproject · startapp · 프로젝트 폴더 구조 · settings.py(INSTALLED_APPS · SECRET_KEY · DEBUG · 언어 · 시간대) · runserver · Post 모델 · makemigrations · migrate · ORM · 관리자 페이지 | 📄 29 | – |
 | 072 | 16주 | [12-18 (금)](days/2026-12-18/) | Django 2일차 — include · urls.py · View(render) · Template · auto_now / auto_now_add 마이그레이션 + BERT 파인튜닝 — NSMC 감성 분석 (다국어 BERT · KLUE BERT · KcELECTRA) | 📄 33 | – |
 | 073 | 17주 | [12-21 (월)](days/2026-12-21/) | Django 3일차 — 정적 파일 · Bootstrap 템플릿 · ListView / DetailView · URL 변수 <int:pk> · 대문 / 자기소개 페이지 · ImageField · MEDIA_URL / MEDIA_ROOT · static() | 📄 41 | – |
-| 074 | 17주 | [12-22 (화)](days/2026-12-22/) | _(작성 전)_ | – | – |
+| 074 | 17주 | [12-22 (화)](days/2026-12-22/) | _(작성 전)_ | 📄 5 | – |
 | 075 | 17주 | 12-23 (수) |  |  |  |
 | 076 | 17주 | 12-24 (목) |  |  |  |
 | 077 | 18주 | 12-28 (월) |  |  |  |
