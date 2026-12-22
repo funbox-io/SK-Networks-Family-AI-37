@@ -130,7 +130,7 @@
 | 071 | 16주 | [12-17 (목)](days/2026-12-17/) | Django 1일차 — MTV 구조 · startproject · startapp · 프로젝트 폴더 구조 · settings.py(INSTALLED_APPS · SECRET_KEY · DEBUG · 언어 · 시간대) · runserver · Post 모델 · makemigrations · migrate · ORM · 관리자 페이지 | 📄 29 | – |
 | 072 | 16주 | [12-18 (금)](days/2026-12-18/) | Django 2일차 — include · urls.py · View(render) · Template · auto_now / auto_now_add 마이그레이션 + BERT 파인튜닝 — NSMC 감성 분석 (다국어 BERT · KLUE BERT · KcELECTRA) | 📄 33 | – |
 | 073 | 17주 | [12-21 (월)](days/2026-12-21/) | Django 3일차 — 정적 파일 · Bootstrap 템플릿 · ListView / DetailView · URL 변수 <int:pk> · 대문 / 자기소개 페이지 · ImageField · MEDIA_URL / MEDIA_ROOT · static() | 📄 41 | – |
-| 074 | 17주 | [12-22 (화)](days/2026-12-22/) | _(작성 전)_ | 📄 25 | – |
+| 074 | 17주 | [12-22 (화)](days/2026-12-22/) | _(작성 전)_ | 📄 33 | – |
 | 075 | 17주 | 12-23 (수) |  |  |  |
 | 076 | 17주 | 12-24 (목) |  |  |  |
 | 077 | 18주 | 12-28 (월) |  |  |  |
