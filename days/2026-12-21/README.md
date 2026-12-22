@@ -20,7 +20,7 @@ tags: django, static-files, staticfiles, bootstrap, bootstrap4, load-static, fin
 
 📊 수업 파일 → [`lecture/work5/`](./lecture/work5/) — [`blog/views.py`](./lecture/work5/blog/views.py) · [`blog/urls.py`](./lecture/work5/blog/urls.py) · [`blog/models.py`](./lecture/work5/blog/models.py) · [`post_list.html`](./lecture/work5/blog/templates/blog/post_list.html) · [`post_detail.html`](./lecture/work5/blog/templates/blog/post_detail.html) · [`single_pages/urls.py`](./lecture/work5/single_pages/urls.py) · [`django_project/urls.py`](./lecture/work5/django_project/urls.py) · [`settings.py`](./lecture/work5/django_project/settings.py) 외 33개 (받은 그대로 · `SECRET_KEY` 값만 `****` · `db.sqlite3` 제외)
 🖼️ 그림 → [`lecture/images/`](./lecture/images/) — 🎬 **시뮬레이션 애니메이션(GIF) 5개** (모든 값 · 화면은 실제 실행 결과 · 무작위 사진은 회색 대체 이미지)
-📖 교재 → `교재14 · 30. Django 프레임워크` (`django교재_v1.pdf`) **p.16~31** (템플릿 문법 · Bootstrap · 정적 파일) + `장고django_보충_교재.pdf` **p.1~8 · p.11~12** (URL 변수 · 미디어 · ImageField · `static()` · 파일 이름 / 확장자 · 네비게이션 바). 남은 범위 : 교재 p.23~24 템플릿 상속 · 보충 p.9~10 첨부 파일 다운로드 (수업 코드에 아직 없음)
+📖 교재 → `교재14 · 30. Django 프레임워크` (`django교재_v1.pdf`) **p.16~31** (템플릿 문법 · Bootstrap · 정적 파일) + `장고django_보충_교재수정.pdf` (수정판) **p.1~8 · p.11~12** (URL 변수 · 미디어 · ImageField · `static()` · 파일 이름 / 확장자 · 네비게이션 바). 남은 범위 : 교재 p.23~24 템플릿 상속 · 보충 p.9~10 첨부 파일 다운로드 (수업 코드에 아직 없음)
 ⚙️ **설치 · 실행** — `pip install django pillow` → 받은 폴더에서 `migrate` → `createsuperuser` → `runserver` → `/` · `/blog/` · `/admin/`. 노트북은 `pip install "Django==5.2.20" pillow playwright` → `python -m playwright install chromium` (수업 폴더는 건드리지 않고 임시 복사본에서 실험)
 
 > **출력 표시** — `$ python …` 명령과 출력 · `⟪변수 없음⟫` 드러낸 빈 변수 · `📝` 고칠 점 · 보충
@@ -99,6 +99,8 @@ urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)   #
 - `static()` 은 **`DEBUG=True` 에서만** URL 을 만든다(`DEBUG=False` 면 0개) — 배포에서는 웹 서버 · 클라우드 저장소가 미디어 파일을 보낸다.
 - Pillow 가 없으면 `check` 가 `fields.E210 Cannot use ImageField because Pillow is not installed` 로 멈춘다 (교재 p.3 `pip install django pillow …`).
 - 같은 이름을 또 올리면 `sample_xxxxxxx.png` 처럼 무작위 7글자를 붙여 저장한다 (덮어쓰지 않음).
+- 📝 보충 p.5 의 `<img src="{{ p.head_image.url }}">` 한 줄만 쓰면 이미지 없는 글에서 `ValueError: The 'head_image' attribute has no file associated with it.` → p.6 처럼 `{% if p.head_image %}` … `{% endif %}` 로 감싼다 (수업 템플릿은 이미 감싸 둠).
+- 📝 보충 예시 경로 p.2 · p.6 `work6/_media/…` → 수업 폴더 `work5/_media/…` (수정판 p.4 는 `work5` 로 고쳐짐).
 - 📝 보충 p.8 `split('.')[-1]` 은 `Report.PDF` → `'PDF'` 라 템플릿의 `== 'pdf'` 와 어긋남 → `.lower()` · 보충 p.10 `Download<a>` → `</a>`.
 
 ---
@@ -128,6 +130,7 @@ urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)   #
 - [x] 교재 p.18 : `truncatechars:10` 은 `…` 포함 10글자
 - [x] 교재 p.30 · 31 : `'static/’` 따옴표 · '압축 해재'
 - [x] 보충 p.4 : `static()` 은 import 2줄 함께 · `DEBUG=True` 전용
+- [x] 보충 p.5 · 6 : `head_image.url` 은 `{% if p.head_image %}` 안에서 (없으면 `ValueError`) · 예시 경로 `work6` → `work5`
 - [x] 보충 p.8 · 10 : 확장자 대소문자 · `Download<a>` → `</a>`
 
 **직접 해본 것**
