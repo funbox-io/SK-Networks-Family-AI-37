@@ -6,7 +6,7 @@
 |:--|:--|
 | 📅 **교육기간** | 2026-09-04 ~ 2027-03-03 · **120일 / 960시간** |
 | ⏰ **교육시간** | 주중 09:00 ~ 18:00 (1일 8시간) |
-| 📈 **기록 진행률** | `███████████░░░░░░░░░` **68 / 120일 (57%)** |
+| 📈 **기록 진행률** | `███████████░░░░░░░░░` **67 / 120일 (56%)** |
 | 🌐 **웹으로 보기** | [https://funbox-io.github.io/SK-Networks-Family-AI-37/](https://funbox-io.github.io/SK-Networks-Family-AI-37/) — 검색 · 교과목 필터 |
 | 📖 **설정 · 사용법** | [.setup/SETUP.md](.setup/SETUP.md) |
 
@@ -119,7 +119,7 @@
 </details>
 
 <details open>
-<summary><b>AI 활용 애플리케이션 개발</b> · 2026-12-11 ~ 2027-01-05 · 10/16일 기록됨</summary>
+<summary><b>AI 활용 애플리케이션 개발</b> · 2026-12-11 ~ 2027-01-05 · 9/16일 기록됨</summary>
 
 | Day | 주차 | 날짜 | 주제 | 수업 | 복습 |
 |:-:|:-:|:--|:--|:-:|:-:|
@@ -132,7 +132,7 @@
 | 073 | 17주 | [12-21 (월)](days/2026-12-21/) | Django 3일차 — 정적 파일 · Bootstrap 템플릿 · ListView / DetailView · URL 변수 <int:pk> · 대문 / 자기소개 페이지 · ImageField · MEDIA_URL / MEDIA_ROOT · static() | 📄 41 | – |
 | 074 | 17주 | [12-22 (화)](days/2026-12-22/) | Django 4일차 — 템플릿 상속 (base.html · block · extends · include) · 테스트 (tests.py · TestCase · Client · BeautifulSoup) · 첨부 파일 FileField · get_file_name / get_file_ext · 다운로드 버튼 | 📄 46 | – |
 | 075 | 17주 | [12-23 (수)](days/2026-12-23/) | Django 5일차 — 작성자 ForeignKey(User) · 마이그레이션 0005 / 0006 · on_delete · null vs blank · N + 1 · select_related + 서울시 상권 분석 에이전트 완성본 (LangGraph 조건부 그래프 · PydanticAI 구조화 출력 · AIOMySQLSaver · SQL 안전장치) | 📄 53 | – |
-| 076 | 17주 | [12-24 (목)](days/2026-12-24/) | 서울시 상권 분석 에이전트 완성본 — LangGraph 조건부 그래프 · PydanticAI 구조화 출력(output_type) · NL2SQL · AIOMySQLSaver 체크포인터 · thread_id 대화 기억 · PyMySQL 호환 패치 · SQL 안전장치 | 📄 2 | – |
+| 076 | 17주 | [12-24 (목)](days/2026-12-24/) | 서울시 상권 분석 에이전트 완성본 — LangGraph 조건부 그래프 · PydanticAI 구조화 출력(output_type) · NL2SQL · AIOMySQLSaver 체크포인터 · thread_id 대화 기억 · PyMySQL 호환 패치 · SQL 안전장치 | – | – |
 | 077 | 18주 | 12-28 (월) |  |  |  |
 | 078 | 18주 | 12-29 (화) |  |  |  |
 | 079 | 18주 | 12-30 (수) |  |  |  |

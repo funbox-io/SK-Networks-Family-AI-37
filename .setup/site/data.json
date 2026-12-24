@@ -7,7 +7,7 @@
   "dailyHours": "주중 09:00 ~ 18:00 (1일 8시간)",
   "generated": "2026-12-24",
   "total": 120,
-  "done": 68,
+  "done": 67,
   "passed": 76,
   "phases": [
     {
@@ -3601,7 +3601,7 @@
         "상권분석",
         "추정매출"
       ],
-      "lecture": 2,
+      "lecture": 0,
       "review": 0,
       "exists": true
     },
