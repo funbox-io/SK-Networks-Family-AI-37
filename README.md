@@ -14,7 +14,7 @@
 
 ## 🕘 최근 기록
 
-- **Day 076** · [2026-12-24 (목)](days/2026-12-24/) — _(제목 작성 전)_
+- **Day 076** · [2026-12-24 (목)](days/2026-12-24/) — 서울시 상권 분석 에이전트 완성본 — LangGraph 조건부 그래프 · PydanticAI 구조화 출력(output_type) · NL2SQL · AIOMySQLSaver 체크포인터 · thread_id 대화 기억 · PyMySQL 호환 패치 · SQL 안전장치
 - **Day 075** · [2026-12-23 (수)](days/2026-12-23/) — Django 5일차 — 작성자 ForeignKey(User) · 마이그레이션 0005 (default=1 · CASCADE) / 0006 (null=True · SET_NULL) · on_delete · 작성자 없는 글 표시 · null vs blank · N + 1 쿼리 · select_related
 - **Day 074** · [2026-12-22 (화)](days/2026-12-22/) — Django 4일차 — 템플릿 상속 (base.html · block · extends · include) · 테스트 (tests.py · TestCase · Client · BeautifulSoup) · 첨부 파일 FileField · get_file_name / get_file_ext · 다운로드 버튼
 - **Day 073** · [2026-12-21 (월)](days/2026-12-21/) — Django 3일차 — 정적 파일 · Bootstrap 템플릿 · ListView / DetailView · URL 변수 <int:pk> · 대문 / 자기소개 페이지 · ImageField · MEDIA_URL / MEDIA_ROOT · static()
@@ -132,7 +132,7 @@
 | 073 | 17주 | [12-21 (월)](days/2026-12-21/) | Django 3일차 — 정적 파일 · Bootstrap 템플릿 · ListView / DetailView · URL 변수 <int:pk> · 대문 / 자기소개 페이지 · ImageField · MEDIA_URL / MEDIA_ROOT · static() | 📄 41 | – |
 | 074 | 17주 | [12-22 (화)](days/2026-12-22/) | Django 4일차 — 템플릿 상속 (base.html · block · extends · include) · 테스트 (tests.py · TestCase · Client · BeautifulSoup) · 첨부 파일 FileField · get_file_name / get_file_ext · 다운로드 버튼 | 📄 46 | – |
 | 075 | 17주 | [12-23 (수)](days/2026-12-23/) | Django 5일차 — 작성자 ForeignKey(User) · 마이그레이션 0005 (default=1 · CASCADE) / 0006 (null=True · SET_NULL) · on_delete · 작성자 없는 글 표시 · null vs blank · N + 1 쿼리 · select_related | 📄 46 | – |
-| 076 | 17주 | [12-24 (목)](days/2026-12-24/) | _(작성 전)_ | 📄 8 | – |
+| 076 | 17주 | [12-24 (목)](days/2026-12-24/) | 서울시 상권 분석 에이전트 완성본 — LangGraph 조건부 그래프 · PydanticAI 구조화 출력(output_type) · NL2SQL · AIOMySQLSaver 체크포인터 · thread_id 대화 기억 · PyMySQL 호환 패치 · SQL 안전장치 | 📄 8 | – |
 | 077 | 18주 | 12-28 (월) |  |  |  |
 | 078 | 18주 | 12-29 (화) |  |  |  |
 | 079 | 18주 | 12-30 (수) |  |  |  |
