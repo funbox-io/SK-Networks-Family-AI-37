@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+</head>
+<body>
+    <h1>Blog</h1>
+
+    <!-- index() 함수를 PostList로 변환 시 html에 제공되는 데이터 posts 대신 post_list 사용 -->
+{% for p in post_list %}
+    <hr>
+    <!-- p.get_absolute_url: '127.0.0.1:8000/blog/1/' -->
+    <h2><a href="{{ p.get_absolute_url }}">{{ p.title }}</a></h2>
+    <!-- <h2>{{ p.title }}</h2> -->
+    <h3>{{ p }}</h3>
+    <h4>{{ p.created_at }}</h4>
+    <p>{{ p.content }}</p>
+{% endfor %}
+
+</body>
+</html>
