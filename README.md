@@ -14,11 +14,11 @@
 
 ## 🕘 최근 기록
 
+- **Day 076** · [2026-12-24 (목)](days/2026-12-24/) — _(제목 작성 전)_
 - **Day 075** · [2026-12-23 (수)](days/2026-12-23/) — _(제목 작성 전)_
 - **Day 074** · [2026-12-22 (화)](days/2026-12-22/) — Django 4일차 — 템플릿 상속 (base.html · block · extends · include) · 테스트 (tests.py · TestCase · Client · BeautifulSoup) · 첨부 파일 FileField · get_file_name / get_file_ext · 다운로드 버튼
 - **Day 073** · [2026-12-21 (월)](days/2026-12-21/) — Django 3일차 — 정적 파일 · Bootstrap 템플릿 · ListView / DetailView · URL 변수 <int:pk> · 대문 / 자기소개 페이지 · ImageField · MEDIA_URL / MEDIA_ROOT · static()
 - **Day 072** · [2026-12-18 (금)](days/2026-12-18/) — Django 2일차 — include · urls.py · View(render) · Template · auto_now / auto_now_add 마이그레이션 + BERT 파인튜닝 — NSMC 감성 분석 (다국어 BERT · KLUE BERT · KcELECTRA)
-- **Day 071** · [2026-12-17 (목)](days/2026-12-17/) — Django 1일차 — MTV 구조 · startproject · startapp · 프로젝트 폴더 구조 · settings.py(INSTALLED_APPS · SECRET_KEY · DEBUG · 언어 · 시간대) · runserver · Post 모델 · makemigrations · migrate · ORM · 관리자 페이지
 
 ---
 
@@ -132,7 +132,7 @@
 | 073 | 17주 | [12-21 (월)](days/2026-12-21/) | Django 3일차 — 정적 파일 · Bootstrap 템플릿 · ListView / DetailView · URL 변수 <int:pk> · 대문 / 자기소개 페이지 · ImageField · MEDIA_URL / MEDIA_ROOT · static() | 📄 41 | – |
 | 074 | 17주 | [12-22 (화)](days/2026-12-22/) | Django 4일차 — 템플릿 상속 (base.html · block · extends · include) · 테스트 (tests.py · TestCase · Client · BeautifulSoup) · 첨부 파일 FileField · get_file_name / get_file_ext · 다운로드 버튼 | 📄 46 | – |
 | 075 | 17주 | [12-23 (수)](days/2026-12-23/) | _(작성 전)_ | – | – |
-| 076 | 17주 | 12-24 (목) |  |  |  |
+| 076 | 17주 | [12-24 (목)](days/2026-12-24/) | _(작성 전)_ | – | – |
 | 077 | 18주 | 12-28 (월) |  |  |  |
 | 078 | 18주 | 12-29 (화) |  |  |  |
 | 079 | 18주 | 12-30 (수) |  |  |  |
@@ -261,4 +261,4 @@ python3 .setup/scripts/build_index.py          # 진도표만 다시 만들기
 3. `days/<날짜>/README.md` 맨 위 `title:` 에 그날 주제를 한 줄 적습니다. → 진도표에 그대로 표시됩니다.
 4. push 하면 GitHub Actions 가 진도표와 웹사이트를 알아서 갱신합니다.
 
-<sub>이 문서는 <code>.setup/scripts/build_index.py</code> 가 자동으로 만듭니다. 직접 고치지 마세요. (마지막 갱신 2026-12-23)</sub>
+<sub>이 문서는 <code>.setup/scripts/build_index.py</code> 가 자동으로 만듭니다. 직접 고치지 마세요. (마지막 갱신 2026-12-24)</sub>
