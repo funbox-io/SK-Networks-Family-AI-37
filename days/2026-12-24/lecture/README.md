@@ -5,7 +5,7 @@
 | [`linux_shell_basic_commands.ipynb`](./linux_shell_basic_commands.ipynb) | WSL 설치(⏳ Windows 단계) → 리눅스 기본 개념(`uname` · `/etc/os-release`) → **커널과 셸, 셸과 터미널** (`tty` · 터미널 없이 `not a tty` · `strace` 로 `execve` → `mkdir()`) → 위치 · 둘러보기 → 파일 · 디렉터리 (`cp` 덮어쓰기 실험) → 명령어 알아보기 → **`echo` · `cat` · 리다이렉션 · here document** (`>` / `>>` / `2>` / `noclobber` / `<<EOF` / `<<'EOF'` / 공백 있는 `EOF`) |
 | [`linux_permissions_sudo.ipynb`](./linux_permissions_sudo.ipynb) | 슬라이드 p.7~8 **sudo 실습 5단계** 그대로 → 파일 권한 읽기(`/etc/shadow`) → `chmod`(숫자 · 글자) → `umask` → 터미널 두 개로 **다른 계정에서 보기** → **그룹 바꾸기의 함정** (로그인해 있던 셸 · `-G` vs `-aG`) → 실습 계정 · 파일 정리 |
 | [`리눅스_echo_cat_명령어_수정본.md`](./리눅스_echo_cat_명령어_수정본.md) | 수업 정리 자료 `리눅스_ echo_cat 명령어.pdf` 를 실행해 보고 고친 것 (📝 표시) |
-| [`images/`](./images/) | 🎬 시뮬레이션 애니메이션(GIF) 5개 — 터미널 글자는 모두 노트북 실제 출력 (`anim_02` 는 같은 명령을 다시 실행해 노트북 출력과 같은지 확인) |
+| [`images/`](./images/) | 🎬 시뮬레이션 애니메이션(GIF) 5개 (Manim 으로 제작) — 터미널 글자는 모두 노트북 실제 출력 (`anim_02` 는 같은 명령을 다시 실행해 노트북 출력과 같은지 확인) |
 
 **받은 자료** — 슬라이드 `linux교재.pdf` (`교재15 · 31. 리눅스`, 9쪽)와 정리 자료 `리눅스_ echo_cat 명령어.pdf` (2쪽). 교재 · 자료 PDF 는 올리지 않았다. 슬라이드가 쪽 · 장 번호로 가리키는 **리눅스 교재는 받지 않았다**.
 

@@ -19,7 +19,7 @@ tags: linux, ubuntu, wsl, wsl2, powershell, kernel, shell, bash, terminal, tty, 
 - [`lecture/linux_permissions_sudo.ipynb`](./lecture/linux_permissions_sudo.ipynb) — sudo 실습 5단계 · 파일 권한 · `chmod` · `umask` · 다른 계정에서 보기 · 그룹 바꾸기의 함정 두 가지 · 실습 계정 정리
 
 📝 메모 → [`lecture/리눅스_echo_cat_명령어_수정본.md`](./lecture/리눅스_echo_cat_명령어_수정본.md) (정리 자료 `리눅스: echo/cat 명령어` 를 실행해 보고 고친 것)
-🖼️ 그림 → [`lecture/images/`](./lecture/images/) — 🎬 **시뮬레이션 애니메이션(GIF) 5개** (터미널 글자는 모두 노트북의 실제 출력)
+🖼️ 그림 → [`lecture/images/`](./lecture/images/) — 🎬 **시뮬레이션 애니메이션(GIF) 5개** (Manim 으로 제작 · 터미널 글자는 모두 노트북의 실제 출력)
 📖 교재 → `교재15 · 31. 리눅스` 슬라이드 **p.1~9 전체** — p.3 WSL · p.4 기본 개념(리눅스 교재 **p.16~17**) · p.5 커널과 셸, 셸과 터미널(**p.45~49**) · p.6 실습(**3 · 4 · 5장 · 6장 6.1절까지 · 9장**) · p.7~8 sudo 실습. 리눅스 교재 PDF 는 받지 않아 장마다의 범위는 확인하지 못했다
 ⚙️ **설치 · 실행** — PowerShell(관리자)에서 `wsl --install` → 재부팅 → Ubuntu 창에서 사용자 이름 · 비밀번호. 노트북은 WSL Ubuntu 에서 `sudo apt install python3-venv strace` → `python3 -m venv ~/venv && source ~/venv/bin/activate` → `pip install notebook pexpect` → 위에서부터 실행 (가상 터미널에 실제 명령을 입력 · 비밀번호는 무작위로 만들고 찍지 않음 · 실습 계정과 파일은 마지막 칸에서 지움)
 
