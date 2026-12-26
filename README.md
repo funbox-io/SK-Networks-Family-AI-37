@@ -132,7 +132,7 @@
 | 073 | 17주 | [12-21 (월)](days/2026-12-21/) | Django 3일차 — 정적 파일 · Bootstrap 템플릿 · ListView / DetailView · URL 변수 <int:pk> · 대문 / 자기소개 페이지 · ImageField · MEDIA_URL / MEDIA_ROOT · static() | 📄 41 | – |
 | 074 | 17주 | [12-22 (화)](days/2026-12-22/) | Django 4일차 — 템플릿 상속 (base.html · block · extends · include) · 테스트 (tests.py · TestCase · Client · BeautifulSoup) · 첨부 파일 FileField · get_file_name / get_file_ext · 다운로드 버튼 | 📄 46 | – |
 | 075 | 17주 | [12-23 (수)](days/2026-12-23/) | Django 5일차 — 작성자 ForeignKey(User) · 마이그레이션 0005 / 0006 · on_delete · null vs blank · N + 1 · select_related + 서울시 상권 분석 에이전트 완성본 (LangGraph 조건부 그래프 · PydanticAI 구조화 출력 · AIOMySQLSaver · SQL 안전장치) | 📄 53 | – |
-| 076 | 17주 | [12-24 (목)](days/2026-12-24/) | 리눅스 1일차 — WSL 실습 환경 · 커널과 셸 · 셸과 터미널 · 기본 명령어 · echo / cat 리다이렉션 · here document · 파일 권한 · chmod · umask · sudo 실습 (adduser · su · usermod -aG) | 📄 9 | – |
+| 076 | 17주 | [12-24 (목)](days/2026-12-24/) | 리눅스 1일차 — WSL 실습 환경 · 커널과 셸 · 셸과 터미널 · 기본 명령어 · echo / cat 리다이렉션 · here document · 파일 권한 · chmod · umask · sudo 실습 (adduser · su · usermod -aG) | 📄 14 | – |
 | 077 | 18주 | 12-28 (월) |  |  |  |
 | 078 | 18주 | 12-29 (화) |  |  |  |
 | 079 | 18주 | 12-30 (수) |  |  |  |
