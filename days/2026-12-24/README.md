@@ -19,7 +19,7 @@ tags: linux, ubuntu, wsl, wsl2, powershell, kernel, shell, bash, terminal, tty, 
 - [`lecture/linux_permissions_sudo.ipynb`](./lecture/linux_permissions_sudo.ipynb) — sudo 실습 5단계 · 파일 권한 · `chmod` · `umask` · 다른 계정에서 보기 · 그룹 바꾸기의 함정 두 가지 · 실습 계정 정리
 
 📝 메모 → [`lecture/리눅스_echo_cat_명령어_수정본.md`](./lecture/리눅스_echo_cat_명령어_수정본.md) (정리 자료 `리눅스: echo/cat 명령어` 를 실행해 보고 고친 것)
-🖼️ 그림 → [`lecture/images/`](./lecture/images/) — 🎬 **시뮬레이션 애니메이션(GIF) 5개** (Manim 으로 제작 · 터미널 글자는 모두 노트북의 실제 출력)
+🖼️ 그림 → [`lecture/images/`](./lecture/images/) — 🎬 **시뮬레이션 애니메이션 5개 (GIF · mp4 영상)** (Manim 으로 제작 · 터미널 글자는 모두 노트북의 실제 출력)
 📖 교재 → `교재15 · 31. 리눅스` 슬라이드 **p.1~9 전체** — p.3 WSL · p.4 기본 개념(리눅스 교재 **p.16~17**) · p.5 커널과 셸, 셸과 터미널(**p.45~49**) · p.6 실습(**3 · 4 · 5장 · 6장 6.1절까지 · 9장**) · p.7~8 sudo 실습. 리눅스 교재 PDF 는 받지 않아 장마다의 범위는 확인하지 못했다
 ⚙️ **설치 · 실행** — PowerShell(관리자)에서 `wsl --install` → 재부팅 → Ubuntu 창에서 사용자 이름 · 비밀번호. 노트북은 WSL Ubuntu 에서 `sudo apt install python3-venv strace` → `python3 -m venv ~/venv && source ~/venv/bin/activate` → `pip install notebook pexpect` → 위에서부터 실행 (가상 터미널에 실제 명령을 입력 · 비밀번호는 무작위로 만들고 찍지 않음 · 실습 계정과 파일은 마지막 칸에서 지움)
 
@@ -65,6 +65,8 @@ mkdir("my_folder", 0777)                = 0
 
 ![셸과 커널](./lecture/images/anim_01_shell_kernel.gif)
 
+🎥 [영상(mp4)으로 보기](./lecture/images/anim_01_shell_kernel.mp4)
+
 🎬 `mkdir my_folder` 한 줄이 내려가는 다섯 단계. 터미널(`/dev/pts/0`), 셸(`execve /bin/bash`), 프로그램(`execve /usr/bin/mkdir`), 커널(`mkdir("my_folder", 0777) = 0`), 디스크(`ls -d my_folder`) 순서이고, 단계마다 오른쪽은 그 순간의 실제 출력이다.
 
 - 📝 슬라이드 그림(`사용자 → 배쉬 → 커널 → 하드웨어`)에는 제목에 나오는 **터미널이 없다**. 또 셸이 커널에 '번역된 신호' 를 보내는 것이 아니다. 셸은 **프로그램을 실행**하고, 그 프로그램이 **시스템 콜**로 커널에 요청한다.
@@ -79,6 +81,8 @@ mkdir("my_folder", 0777)                = 0
 | 명령어 알아보기 | `type` · `which` · `help` · `--help` · `man` · `alias` | `ll is aliased to 'ls -alF'` · 작업 공간은 최소 설치라 `man` 대신 `unminimize` 안내 |
 
 ![파일 명령](./lecture/images/anim_02_file_commands.gif)
+
+🎥 [영상(mp4)으로 보기](./lecture/images/anim_02_file_commands.mp4)
 
 🎬 명령 8개를 차례로 실행하면서 매번 `find project | sort` 로 본 폴더 나무다. 새로 생긴 것은 초록, 지워진 것은 빨강이고, 실패한 `rm project/backup` 은 터미널에 빨간 오류로 남는다.
 
@@ -99,6 +103,8 @@ EOF
 ```
 
 ![리다이렉션](./lecture/images/anim_03_redirection.gif)
+
+🎥 [영상(mp4)으로 보기](./lecture/images/anim_03_redirection.mp4)
 
 🎬 `>` · `>>` · `<<EOF` 를 쓸 때마다 파일 내용(실제 `cat` 출력)이 어떻게 바뀌는지 보여 준다. 덮어써서 지워진 줄은 빨강, 새로 들어간 줄은 초록이다. 노랑은 끝 표시처럼 보이지만 내용으로 들어간 줄(`EOF가 …` · `  EOF`)이다.
 
@@ -127,6 +133,8 @@ EOF
 
 ![sudo 5단계](./lecture/images/anim_04_sudo_five_steps.gif)
 
+🎥 [영상(mp4)으로 보기](./lecture/images/anim_04_sudo_five_steps.mp4)
+
 🎬 슬라이드의 5단계를 터미널에서 그대로 따라 한 화면이다. 단계마다 지금 누구인지(`wsluser` / `student`), student 의 그룹(4단계에서 `sudo` 가 생김), `sudo` 의 결과(거절 → 성공)가 바뀐다.
 
 - 📝 `su` 는 **바꿀 계정의 비밀번호**를, `sudo` 는 **내 비밀번호**를 묻는다. Ubuntu sudo 는 확인한 뒤 같은 터미널에서 15분 동안 다시 묻지 않는다(`Authentication timestamp timeout: 15.0 minutes`).
@@ -144,6 +152,8 @@ EOF
 | student 가 `ls /home/wsluser` · `sudo ls /home/wsluser` | `Permission denied`(홈 `750`) · root 로는 `perm_practice` |
 
 ![파일 권한](./lecture/images/anim_05_permissions.gif)
+
+🎥 [영상(mp4)으로 보기](./lecture/images/anim_05_permissions.mp4)
 
 🎬 `secret.txt` 의 권한 9칸이 `600` → `644` 로 바뀔 때 student 터미널의 결과가 어떻게 달라지는지 보여 준다. 나머지(o)의 `r` 이 켜지자 `cat` 은 읽혔지만 `w` 가 없어서 `>>` 는 거절됐다. 마지막 장면은 권한 칸을 보지 않는 root(`sudo`)다.
 
