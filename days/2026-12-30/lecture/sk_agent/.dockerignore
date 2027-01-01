@@ -1,0 +1,10 @@
+# 비밀값 · 로컬 전용 파일은 이미지에 넣지 않는다
+.env
+.env.*
+!.env.example
+db.sqlite3
+__pycache__/
+*.pyc
+.git/
+.vscode/
+*.tar
